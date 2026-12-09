@@ -1,5 +1,14 @@
 # Changelog — Free Immigration Interview Guides
 
+## 2026-12-09 — On-site search and conversion
+- Homepage title, description, canonical, Open Graph, and Twitter card tags use the approved copy. Branded 1200×630 `assets/og.png` (generated, no photos).
+- `robots.txt` already pointed at the sitemap. Sitemap now lists the study pages and the Open Graph image.
+- One JSON-LD block per page (WebSite, Organization, LearningResource, FAQPage, BreadcrumbList). No review or rating markup.
+- Self-hosted `assets/utm.js` stores `utm_*` and the referrer in sessionStorage and copies them into form fields named `utm` and `source`. No cookies and no third-party script.
+- Hero, mid-page, and sticky calls to action. Footer links to the N-400 binder and Family Scam Shield with cross-link campaign parameters.
+- Study pages: N-400 civics PDF, marriage green card interview questions, I-751 interview.
+- Email capture stays on the existing formsubmit form. Analytics is a comment only, until a provider is chosen.
+
 ## V7 — Publish-ready (2026-10-16)
 - Final build packaged for GitHub Pages (main branch root): `immigration-interview-guides-site.zip`.
 
